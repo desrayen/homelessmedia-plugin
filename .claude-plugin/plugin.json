@@ -1,7 +1,7 @@
 {
   "name": "homelessmedia",
   "displayName": "HomelessMedia - Social Media News Aggregator Analysis",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "HomelessMedia brings social media news aggregators and social-publisher news accounts like pubity, theshaderoom, complex, USS Feed, underthedesknews, mosheh. Bring your deep analysis into Claude. Rank accounts by followers and engagement, compare categories, and see which brands appear where, analyze how your competitors are doing. Sign in with your business Google account to access the data.",
   "author": {
     "name": "HomelessMedia",
@@ -11,5 +11,17 @@
   "license": "MIT",
   "documentationUrl": "https://homelessmedia.id/plugin",
   "supportUrl": "https://homelessmedia.id/plugin",
-  "privacyPolicyUrl": "https://homelessmedia.id/privacy"
+  "privacyPolicyUrl": "https://homelessmedia.id/privacy",
+  "keywords": [
+    "homeless media",
+    "social media news",
+    "news aggregator",
+    "social publisher",
+    "instagram analytics",
+    "engagement rate",
+    "competitor analysis",
+    "media planning",
+    "brand research",
+    "homeless media planning"
+  ]
 }
