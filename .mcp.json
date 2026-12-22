@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "homelessmedia": { "type": "http", "url": "https://homelessmedia.id/mcp" }
+  }
+}
